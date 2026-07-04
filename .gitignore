@@ -1,0 +1,32 @@
+# Allowlist approach: ignore everything, then explicitly permit artifacts
+
+*
+
+# --- Permit: experiment code ---
+!exp/
+!exp/*.py
+!exp/*.csv
+!exp/results/
+!exp/results/*.csv
+!exp/results/*.json
+
+# --- Permit: source implementation ---
+!src/
+!src/**
+!src/**/*.py
+
+# --- Permit: figures ---
+!figures/
+!figures/*.png
+!figures/*.pdf
+!figures/*.svg
+
+# --- Permit: root artifacts ---
+!requirements.txt
+!README.md
+!.gitignore
+
+# --- Exclude Python cache everywhere ---
+**/__pycache__/
+**/*.pyc
+**/*.pyo

@@ -1,0 +1,5 @@
+dataset,n_seeds,wilcoxon_stat,p_value,effect_r,mean_reduction,significant
+Synthetic,10,55.0,0.0009765625,1.0,4.0,True
+Adult,10,28.0,0.0078125,0.509090909090909,1.2,True
+German,10,45.0,0.001953125,0.8181818181818182,2.6,True
+Bank,10,55.0,0.0009765625,1.0,3.7,True
