@@ -1,32 +1,25 @@
-# Allowlist approach: ignore everything, then explicitly permit artifacts
-
 *
-
-# --- Permit: experiment code ---
-!exp/
-!exp/*.py
-!exp/*.csv
-!exp/results/
-!exp/results/*.csv
-!exp/results/*.json
-
-# --- Permit: source implementation ---
+!.gitignore
+!README.md
+!LICENSE
+!VERSION
+!MANIFEST-SHA256.json
+!requirements-validation.txt
 !src/
-!src/**
-!src/**/*.py
-
-# --- Permit: figures ---
+!src/gfrm_validation.py
+!src/harnesses/
+!src/harnesses/gfrm_harness.py
+!exp/
+!exp/run_validation.py
+!exp/summarize_validation.py
+!exp/plot_validation.py
+!exp/benchmark_deployment.py
+!exp/validation/
+!exp/validation/*.csv
+!exp/validation/*.json
+!exp/validation/*.npz
+!exp/validation/README.md
 !figures/
 !figures/*.png
-!figures/*.pdf
-!figures/*.svg
-
-# --- Permit: root artifacts ---
-!requirements.txt
-!README.md
-!.gitignore
-
-# --- Exclude Python cache everywhere ---
 **/__pycache__/
 **/*.pyc
-**/*.pyo

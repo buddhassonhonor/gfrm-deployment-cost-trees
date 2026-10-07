@@ -1,0 +1,241 @@
+{
+  "dataset": "BreastCancer",
+  "seed": 0,
+  "beta": 0,
+  "classes": [
+    0,
+    1
+  ],
+  "columns": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "source_mapping": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 7,
+      "label": 0,
+      "threshold": 0.048243999999999995,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 20,
+      "label": 0,
+      "threshold": 16.426,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": 20,
+      "label": 1,
+      "threshold": 14.969999999999999,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": 18,
+      "label": 0,
+      "threshold": 0.007882,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 2,
+      "feature": 1,
+      "label": 0,
+      "threshold": 17.942,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 2,
+      "feature": 21,
+      "label": 0,
+      "threshold": 25.651999999999997,
+      "left": 11,
+      "right": 12
+    },
+    {
+      "depth": 2,
+      "feature": 22,
+      "label": 1,
+      "threshold": 114.3,
+      "left": 13,
+      "right": 14
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": 13,
+      "label": 0,
+      "threshold": 30.423000000000002,
+      "left": 15,
+      "right": 16
+    },
+    {
+      "depth": 3,
+      "feature": 5,
+      "label": 0,
+      "threshold": 0.0889,
+      "left": 17,
+      "right": 18
+    },
+    {
+      "depth": 3,
+      "feature": 17,
+      "label": 1,
+      "threshold": 0.010038899999999998,
+      "left": 19,
+      "right": 20
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 3,
+      "feature": 0,
+      "label": 1,
+      "threshold": 11.8,
+      "left": 21,
+      "right": 22
+    },
+    {
+      "depth": 3,
+      "feature": 2,
+      "label": 1,
+      "threshold": 94.48,
+      "left": 23,
+      "right": 24
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.9298245614035088,
+    "bal_accuracy": 0.9345238095238095,
+    "f1_macro": 0.9259740259740259
+  }
+}

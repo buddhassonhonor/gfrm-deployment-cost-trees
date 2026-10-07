@@ -1,0 +1,322 @@
+{
+  "dataset": "Bank",
+  "seed": 0,
+  "beta": 2,
+  "classes": [
+    0,
+    1
+  ],
+  "columns": [
+    "age",
+    "balance",
+    "day",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "job_admin.",
+    "job_blue-collar",
+    "job_entrepreneur",
+    "job_housemaid",
+    "job_management",
+    "job_retired",
+    "job_self-employed",
+    "job_services",
+    "job_student",
+    "job_technician",
+    "job_unemployed",
+    "job_unknown",
+    "marital_divorced",
+    "marital_married",
+    "marital_single",
+    "education_primary",
+    "education_secondary",
+    "education_tertiary",
+    "education_unknown",
+    "default_no",
+    "default_yes",
+    "housing_no",
+    "housing_yes",
+    "loan_no",
+    "loan_yes",
+    "contact_cellular",
+    "contact_telephone",
+    "contact_unknown",
+    "month_apr",
+    "month_aug",
+    "month_dec",
+    "month_feb",
+    "month_jan",
+    "month_jul",
+    "month_jun",
+    "month_mar",
+    "month_may",
+    "month_nov",
+    "month_oct",
+    "month_sep",
+    "poutcome_failure",
+    "poutcome_other",
+    "poutcome_success",
+    "poutcome_unknown"
+  ],
+  "source_mapping": [
+    "age",
+    "balance",
+    "day",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "job",
+    "marital",
+    "marital",
+    "marital",
+    "education",
+    "education",
+    "education",
+    "education",
+    "default",
+    "default",
+    "housing",
+    "housing",
+    "loan",
+    "loan",
+    "contact",
+    "contact",
+    "contact",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "month",
+    "poutcome",
+    "poutcome",
+    "poutcome",
+    "poutcome"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 3,
+      "label": 0,
+      "threshold": 388.4,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 49,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": 3,
+      "label": 0,
+      "threshold": 569.6,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": 42,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 2,
+      "feature": 3,
+      "label": 1,
+      "threshold": 206.4,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 2,
+      "feature": 49,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 11,
+      "right": 12
+    },
+    {
+      "depth": 2,
+      "feature": 3,
+      "label": 0,
+      "threshold": 846.6,
+      "left": 13,
+      "right": 14
+    },
+    {
+      "depth": 3,
+      "feature": 5,
+      "label": 0,
+      "threshold": 370.0,
+      "left": 15,
+      "right": 16
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": 101.0,
+      "left": 17,
+      "right": 18
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 0,
+      "threshold": 172.8,
+      "left": 19,
+      "right": 20
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": 210.0,
+      "left": 21,
+      "right": 22
+    },
+    {
+      "depth": 3,
+      "feature": 5,
+      "label": 0,
+      "threshold": 335.40000000000003,
+      "left": 23,
+      "right": 24
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": 395.0,
+      "left": 25,
+      "right": 26
+    },
+    {
+      "depth": 3,
+      "feature": 34,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 27,
+      "right": 28
+    },
+    {
+      "depth": 3,
+      "feature": 4,
+      "label": 1,
+      "threshold": 2.0,
+      "left": 29,
+      "right": 30
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8875,
+    "bal_accuracy": 0.7057139412934723,
+    "f1_macro": 0.7155454416157019
+  }
+}

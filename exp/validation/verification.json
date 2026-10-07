@@ -1,0 +1,65 @@
+[
+  {
+    "dataset": "Synthetic",
+    "metric_max_absolute_error": 1.1102230246251565e-16,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "BreastCancer",
+    "metric_max_absolute_error": 1.1102230246251565e-16,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Diabetes",
+    "metric_max_absolute_error": 0,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Heart",
+    "metric_max_absolute_error": 1.1102230246251565e-16,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Adult",
+    "metric_max_absolute_error": 0,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "German",
+    "metric_max_absolute_error": 0,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Bank",
+    "metric_max_absolute_error": 0,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Wine",
+    "metric_max_absolute_error": 1.1102230246251565e-16,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  },
+  {
+    "dataset": "Car",
+    "metric_max_absolute_error": 1.1102230246251565e-16,
+    "partition_verified": true,
+    "folds": 15,
+    "models_per_fold": 12
+  }
+]

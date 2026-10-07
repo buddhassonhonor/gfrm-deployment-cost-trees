@@ -1,0 +1,233 @@
+{
+  "dataset": "Heart",
+  "seed": 0,
+  "beta": 0,
+  "classes": [
+    0,
+    1
+  ],
+  "columns": [
+    "age",
+    "sex",
+    "chest",
+    "resting_blood_pressure",
+    "serum_cholestoral",
+    "fasting_blood_sugar",
+    "resting_electrocardiographic_results",
+    "maximum_heart_rate_achieved",
+    "exercise_induced_angina",
+    "oldpeak",
+    "slope",
+    "number_of_major_vessels",
+    "thal"
+  ],
+  "source_mapping": [
+    "age",
+    "sex",
+    "chest",
+    "resting_blood_pressure",
+    "serum_cholestoral",
+    "fasting_blood_sugar",
+    "resting_electrocardiographic_results",
+    "maximum_heart_rate_achieved",
+    "exercise_induced_angina",
+    "oldpeak",
+    "slope",
+    "number_of_major_vessels",
+    "thal"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 12,
+      "label": 0,
+      "threshold": 3.0,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 2,
+      "label": 0,
+      "threshold": 3.0,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": 9,
+      "label": 1,
+      "threshold": 0.68,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": 9,
+      "label": 0,
+      "threshold": 2.56,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 2,
+      "feature": 11,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 2,
+      "feature": 4,
+      "label": 0,
+      "threshold": 240.0,
+      "left": 11,
+      "right": 12
+    },
+    {
+      "depth": 2,
+      "feature": 2,
+      "label": 1,
+      "threshold": 1.0,
+      "left": 13,
+      "right": 14
+    },
+    {
+      "depth": 3,
+      "feature": 7,
+      "label": 0,
+      "threshold": 161.0,
+      "left": 15,
+      "right": 16
+    },
+    {
+      "depth": 3,
+      "feature": 0,
+      "label": 1,
+      "threshold": 61.0,
+      "left": 17,
+      "right": 18
+    },
+    {
+      "depth": 3,
+      "feature": 7,
+      "label": 0,
+      "threshold": 121.5,
+      "left": 19,
+      "right": 20
+    },
+    {
+      "depth": 3,
+      "feature": 1,
+      "label": 1,
+      "threshold": 0.0,
+      "left": 21,
+      "right": 22
+    },
+    {
+      "depth": 3,
+      "feature": 7,
+      "label": 0,
+      "threshold": 155.2,
+      "left": 23,
+      "right": 24
+    },
+    {
+      "depth": 3,
+      "feature": 6,
+      "label": 1,
+      "threshold": 0.0,
+      "left": 25,
+      "right": 26
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": 119.6,
+      "left": 27,
+      "right": 28
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.7592592592592593,
+    "bal_accuracy": 0.75,
+    "f1_macro": 0.7523809523809524
+  }
+}

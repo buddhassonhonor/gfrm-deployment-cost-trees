@@ -1,0 +1,182 @@
+{
+  "dataset": "Wine",
+  "seed": 0,
+  "beta": 0,
+  "classes": [
+    0,
+    1,
+    2
+  ],
+  "columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "source_mapping": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 12,
+      "label": 1,
+      "threshold": 782.9999999999999,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 11,
+      "label": 1,
+      "threshold": 2.116,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": 6,
+      "label": 0,
+      "threshold": 2.246,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": 3,
+      "label": 2,
+      "threshold": 17.0,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 2,
+      "feature": 9,
+      "label": 1,
+      "threshold": 4.2440000000000015,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 2,
+      "feature": 0,
+      "label": 1,
+      "threshold": 12.29,
+      "left": 11,
+      "right": 12
+    },
+    {
+      "depth": 2,
+      "feature": 0,
+      "label": 0,
+      "threshold": 12.99,
+      "left": 13,
+      "right": 14
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": 6,
+      "label": 2,
+      "threshold": 1.3630000000000002,
+      "left": 15,
+      "right": 16
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": 6,
+      "label": 1,
+      "threshold": 0.6,
+      "left": 17,
+      "right": 18
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": 0,
+      "label": 2,
+      "threshold": 13.27,
+      "left": 19,
+      "right": 20
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 2
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 2
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 2
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8611111111111112,
+    "bal_accuracy": 0.85,
+    "f1_macro": 0.8648388648388649
+  }
+}

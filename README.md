@@ -1,69 +1,73 @@
-# GFRM: Deployment-Cost-Aware Decision Trees via Global Feature Reuse Maximization
+# Global Feature Reuse Maximization (GFRM)
 
-Public artifact repository for the paper:
+Code and generated result data supporting **Deployment-Cost-Aware Decision Trees
+via Global Feature Reuse Maximization for Interpretable Expert Systems**, by
+Zhigao Huang and Pinghui Wu.
 
-> **Deployment-Cost-Aware Decision Trees via Global Feature Reuse Maximization for Interpretable Expert Systems**
-> Zhigao Huang\*, Quanfa Li\*, Musheng Chen, Pinghui Wu†
-> (\* co-first authors; † corresponding author)
+## Version
 
-## Overview
+Release v2.0.0 contains the revised nine-benchmark evaluation. Earlier experiments
+remain in Git history; use this tagged release to reproduce the revised paper.
+The exact published files are covered by `MANIFEST-SHA256.json`.
 
-This repository contains the implementation, experiment scripts, and result files that support all tables and figures in the paper.
+GFRM is a greedy single-tree method with a shared feature-history set across
+branches. Its reuse preference trades predictive performance against input
+footprint; compression does not guarantee preserved accuracy. Raw input
+variables, encoded columns, and variables queried per path are distinct measures.
 
-**GFRM** is a breadth-first greedy decision tree induction strategy that incentivizes reusing already-selected features across the whole tree, directly reducing the global feature provisioning cost without sacrificing single-tree interpretability.
+## Contents
 
-## Repository Structure
+- `src/`: the evaluation implementation and the historical equivalence harness.
+- `exp/`: nested validation, condition analyses, statistics, plotting, and timing.
+- `exp/validation/`: saved fold metrics, held-out predictions, split manifests,
+  summaries, corrected statistics, illustrative trees, correlations and timings.
+- `figures/`: six graphics generated from those saved results.
+- `requirements-validation.txt`: pinned dependencies for Python 3.10.
 
-```
-exp/            Experiment scripts (main results, cost configs, statistics, ablations)
-exp/*.csv       Saved result files for all experiments
-src/            Core GFRM implementation and harness utilities
-figures/        All figures used in the paper
-requirements.txt  Python dependencies
-```
+The protocol uses nine datasets, twelve configurations and fifteen outer folds
+(three repetitions of five-fold validation), yielding 1,620 outer-test evaluations.
+Parameter selection and preprocessing use three-fold inner validation. Condition
+analyses use five separate prespecified holdouts. See `exp/validation/README.md`
+for benchmark sources, filenames, seeds, result interpretation, and exact commands.
 
-## Reproducing Results
+## Reproduce saved statistics and figures
 
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the main experiment (Tables 1–3):
-
-```bash
-python exp/01_main_full_experiment_v2.py
-```
-
-Run cost configuration experiments (Table 4):
-
-```bash
-python exp/02_cost_configurations.py
+```sh
+python -m pip install -r requirements-validation.txt
+python exp/summarize_validation.py
+python exp/plot_validation.py
 ```
 
-Run statistical significance tests (Table 5):
+These commands use the archived predictions and results and do not train models
+or require original benchmark files. They overwrite derived summaries and figures.
+Keep a copy of the release when comparing regenerated outputs.
 
-```bash
-python exp/06_wilcoxon_test.py
+## Rerun models
+
+Download the original public data from the sources listed in
+`exp/validation/README.md`. The default data root is `data/` in the repository;
+set `GFRM_DATA_ROOT` to another directory if needed. Then run:
+
+```sh
+python exp/run_validation.py --mode all --workers 4
+python exp/benchmark_deployment.py
+python exp/summarize_validation.py
+python exp/plot_validation.py
 ```
 
-Run bootstrap confidence intervals (Table 6):
+The runner fails if required original files are absent and never substitutes
+synthetic data for an unavailable real benchmark. Software timing depends on
+hardware and load. Platform paths in split manifests have been made relative;
+original dataset hashes, row identities, partitions and numerical results remain
+unchanged. The recorded Python executable path was removed from environment
+metadata; library versions and hardware information were retained.
 
-```bash
-python exp/07_bootstrap_ci.py
-```
+## License and data access
 
-Run runtime overhead benchmark (Table 8):
+The code is released under the MIT License, as declared in the existing repository.
+Original third-party benchmark data are obtained from UCI, OpenML or scikit-learn
+and remain subject to their source terms; they are not redistributed here.
+The archive provides generated result data, predictions and acquisition instructions.
 
-```bash
-python exp/04_runtime_overhead.py
-```
-
-## Requirements
-
-Python 3.9+. See `requirements.txt` for package versions.
-
-## License
-
-Code is released under the MIT License for research reproducibility.
+Manuscript sources, manuscript PDFs, review correspondence, local notes, credentials,
+and caches are not part of this artifact release.

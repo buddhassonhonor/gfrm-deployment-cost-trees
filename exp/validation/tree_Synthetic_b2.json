@@ -1,0 +1,247 @@
+{
+  "dataset": "Synthetic",
+  "seed": 0,
+  "beta": 2,
+  "classes": [
+    0,
+    1
+  ],
+  "columns": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19"
+  ],
+  "source_mapping": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 12,
+      "label": 1,
+      "threshold": 0.6370641688639683,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 10,
+      "label": 1,
+      "threshold": -0.27125737216986406,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": 10,
+      "label": 0,
+      "threshold": -0.9641171373922404,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": 12,
+      "label": 1,
+      "threshold": 0.2184451791005784,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 2,
+      "feature": 10,
+      "label": 1,
+      "threshold": 2.1176038691033843,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 2,
+      "feature": 3,
+      "label": 1,
+      "threshold": 0.263708703676425,
+      "left": 11,
+      "right": 12
+    },
+    {
+      "depth": 2,
+      "feature": 12,
+      "label": 0,
+      "threshold": 1.1381679216214178,
+      "left": 13,
+      "right": 14
+    },
+    {
+      "depth": 3,
+      "feature": 13,
+      "label": 1,
+      "threshold": -2.9243453447439203,
+      "left": 15,
+      "right": 16
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": -0.6224968309421144,
+      "left": 17,
+      "right": 18
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 1,
+      "threshold": 1.2907214571619037,
+      "left": 19,
+      "right": 20
+    },
+    {
+      "depth": 3,
+      "feature": 13,
+      "label": 1,
+      "threshold": 2.6245056816542407,
+      "left": 21,
+      "right": 22
+    },
+    {
+      "depth": 3,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 3,
+      "feature": 3,
+      "label": 0,
+      "threshold": 0.5145696757261029,
+      "left": 23,
+      "right": 24
+    },
+    {
+      "depth": 3,
+      "feature": 13,
+      "label": 0,
+      "threshold": 0.3761840005483829,
+      "left": 25,
+      "right": 26
+    },
+    {
+      "depth": 3,
+      "feature": 9,
+      "label": 0,
+      "threshold": -2.9995177719720907,
+      "left": 27,
+      "right": 28
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.92,
+    "bal_accuracy": 0.92,
+    "f1_macro": 0.91999199919992
+  }
+}

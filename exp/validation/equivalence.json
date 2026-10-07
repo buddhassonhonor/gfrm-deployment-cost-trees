@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 0,
+    "beta": 0,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 0,
+    "beta": 0.5,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 0,
+    "beta": 1,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 0,
+    "beta": 2,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 1,
+    "beta": 0,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 1,
+    "beta": 0.5,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 1,
+    "beta": 1,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 1,
+    "beta": 2,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 2,
+    "beta": 0,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 2,
+    "beta": 0.5,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 2,
+    "beta": 1,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 2,
+    "beta": 2,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 3,
+    "beta": 0,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 3,
+    "beta": 0.5,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 3,
+    "beta": 1,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 3,
+    "beta": 2,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 4,
+    "beta": 0,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 4,
+    "beta": 0.5,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 4,
+    "beta": 1,
+    "prediction_disagreements": 0,
+    "same_features": true
+  },
+  {
+    "seed": 4,
+    "beta": 2,
+    "prediction_disagreements": 0,
+    "same_features": true
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "dataset": "Car",
+  "seed": 0,
+  "beta": 0,
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "columns": [
+    "buying_high",
+    "buying_low",
+    "buying_med",
+    "buying_vhigh",
+    "maint_high",
+    "maint_low",
+    "maint_med",
+    "maint_vhigh",
+    "doors_2",
+    "doors_3",
+    "doors_4",
+    "doors_5more",
+    "persons_2",
+    "persons_4",
+    "persons_more",
+    "lug_boot_big",
+    "lug_boot_med",
+    "lug_boot_small",
+    "safety_high",
+    "safety_low",
+    "safety_med"
+  ],
+  "source_mapping": [
+    "buying",
+    "buying",
+    "buying",
+    "buying",
+    "maint",
+    "maint",
+    "maint",
+    "maint",
+    "doors",
+    "doors",
+    "doors",
+    "doors",
+    "persons",
+    "persons",
+    "persons",
+    "lug_boot",
+    "lug_boot",
+    "lug_boot",
+    "safety",
+    "safety",
+    "safety"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "feature": 19,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "depth": 1,
+      "feature": 12,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 3,
+      "right": 4
+    },
+    {
+      "depth": 1,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 2,
+      "feature": 3,
+      "label": 1,
+      "threshold": 0.0,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "depth": 2,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 3,
+      "feature": 0,
+      "label": 1,
+      "threshold": 0.0,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "depth": 3,
+      "feature": 6,
+      "label": 0,
+      "threshold": 0.0,
+      "left": 9,
+      "right": 10
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 0
+    },
+    {
+      "depth": 4,
+      "feature": -1,
+      "label": 1
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8179190751445087,
+    "bal_accuracy": 0.43845926800472257,
+    "f1_macro": 0.40008183306055645
+  }
+}
